@@ -6,15 +6,15 @@ The custom "Payments/Paiements" tab in the sidebar replaces the default one.
 
 ### Structure of the plugin
 
-woocommerce-dem-gateway
-|-- woocommerce-dem-gateway.php
-|-- README.md
-|-- Controller
-|    |-- dem_custom_menu.php
-|    |-- dem_payment_method.php
-|-- View
-|    |-- dem_set_payments.php
-|-- public
-    |-- img
-    |-- js
-    |-- style
+woocommerce-dem-gateway/  
+|-- woocommerce-dem-gateway.php  
+|-- README.md  
+|-- Controller/  
+|    |-- dem_custom_menu.php  
+|    |-- dem_payment_method.php  
+|-- View/  
+|    |-- dem_set_payments.php  
+|-- public/  
+    |-- img/  
+    |-- js/  
+    |-- style/  
