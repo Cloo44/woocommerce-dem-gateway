@@ -1,4 +1,8 @@
 <?php
+/**
+ * Settings for the custom gateway.
+ */
+
 
 /**
  	 * Gateway class; instance créée dans woocommerce/includes/class-wc-payment-gateways.php l.101 :
@@ -10,35 +14,71 @@
 			$this->id = 'dem_gateway';
 			$this->icon = 'dashicons-admin-site';
 			$this->has_fields = true;
-			$this->method_title = 'Passerelle de DEM';
-			$this->title = 'Options de paiement proposées :';
-			$this->method_description = 'La nouvelle passerelle de paiement.';
-			$this->description = 'Choisissez parmi les options de paiement suivantes.';
+			$this->method_title = 'Saisie des paiements';
+			$this->method_description = 'Saisir les paiements versés par les élèves/stagiaires.';
 
 			$this->init_form_fields();
 			$this->init_settings();
 
 			$this->form_fields = array(
+
+				'user' => array(
+					'title' => 'Compte utilisateur',
+					'type' => 'select'
+				),
+				'sum' => array(
+					'title' => 'Montant versé',
+					'type' => 'text'
+				),
+				'method' => array(
+					'title' => 'Méthode de paiement',
+					'type' => 'select',
+					'default' => ''
+				),
+				'status' => array(
+					'title' => 'Statut de la commande',
+					'type' => 'select',
+					'default' => 'En attente'
+				),
+				'stillDue' => array(
+					'title' => 'Reste à payer',
+					'type' => 'text'
+				),
 				
-					'enabled' => array(
+				'enabled' => array(
 						'title' => __( 'Enable/Disable', 'woocommerce' ),
 						'type' => 'checkbox',
-						'label' => __( 'Autoriser les chèques vacances', 'woocommerce' ),
+						'label' => 'Activer la saisie de paiement manuelle',
 						'default' => 'yes'
-					),
-					'title' => array(
-						'title' => __( 'Title', 'woocommerce' ),
-						'type' => 'text',
-						'description' => __( 'This controls the title which the user sees during checkout.', 'woocommerce' ),
-						'default' => __( 'Chèques vacances', 'woocommerce' ),
-						'desc_tip' => true,
-					),
-					'description' => array(
-						'title' => __( 'Customer Message', 'woocommerce' ),
-						'type' => 'textarea',
-						'default' => ''
 					)
+				// 'title' => array(
+					// 	'title' => __( 'Title', 'woocommerce' ),
+					// 	'type' => 'text',
+					// 	'description' => __( 'This controls the title which the user sees during checkout.', 'woocommerce' ),
+					// 	'default' => __( 'Chèques vacances', 'woocommerce' ),
+					// 	'desc_tip' => true,
+					// ),
+				// 'description' => array(
+					// 	'title' => __( 'Customer Message', 'woocommerce' ),
+					// 	'type' => 'textarea',
+					// 	'default' => ''
+					// )
 			);
-			add_action( 'woocommerce_update_options_payment_gateways_' . $this->id, array( $this, 'process_admin_options' ) );
+
+			// add_action( 'woocommerce_update_options_payment_gateways_' . $this->id, array( $this, 'process_admin_options' ) );
 		}
+
+		// public function dem_save_payment(){
+		// 	global $wpdb;
+    
+    	// 	$wpdb->insert(
+		// 		$wpdb->prefix . 'wc_order_stats',
+		// 		[
+		// 			'order_id' => //,
+		// 			'amount' => //,
+		// 			'date_paid' => //
+		// 		],
+		// 	);
+		// }
 	}
+

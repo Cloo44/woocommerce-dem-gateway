@@ -18,7 +18,7 @@ class WC_Dem_Custom_Menu {
 
     public function dem_admin_menu() {
         add_action('admin_menu', [$this, 'dem_create_tab']);
-        add_action('admin_menu', [$this, 'dem_remove_payments_from_wp_sidebar_menu'], 9999);
+        // add_action('admin_menu', [$this, 'dem_remove_payments_from_wp_sidebar_menu'], 9999);
     }
 
     // Delete default "Payments" tab

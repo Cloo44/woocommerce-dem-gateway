@@ -1,15 +1,18 @@
 <?php
-/*
-Plugin Name: WooCommerce DEM Gateway
-Plugin URI: https://woothemes.com/woocommerce
-Description: Saisie manuelle des paiements sur l'interface administrateur.
-Version: 1.0
-Author: WooThemes
-Author URI: https://woothemes.com/
-	Copyright: © 2009-2011 WooThemes.
-	License: GNU General Public License v3.0
-	License URI: http://www.gnu.org/licenses/gpl-3.0.html
-*/
+/**
+ * Plugin Name: WooCommerce DEM Gateway
+ * Plugin URI: https://woothemes.com/woocommerce
+ * Description: Saisie manuelle des paiements sur l'interface administrateur.
+ * Version: 1.0
+ * Author: WooThemes
+ * Author URI: https://woothemes.com/
+ *	Copyright: © 2009-2011 WooThemes.
+ *	License: GNU General Public License v3.0
+ *	License URI: http://www.gnu.org/licenses/gpl-3.0.html
+ * Requires Plugins: woocommerce
+ */
+
+
 
 defined( 'ABSPATH' ) || exit;
 

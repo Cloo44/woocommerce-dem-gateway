@@ -1,5 +1,7 @@
 <?php
 
+
+
 ?>
 
 <h1>Saisie des Paiements</h1>
@@ -15,6 +17,7 @@
             <option value="0">options définies dans wp_options</option>
         </select>
     </div>
+    <!-- indiqué dans Commandes -->
         <label for="status">Statut de l'insctiption</label>
         <select name="status" id="status">
             <option value="0">à définir</option>
