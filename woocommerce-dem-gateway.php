@@ -17,7 +17,6 @@
 defined( 'ABSPATH' ) || exit;
 
 require_once __DIR__ . '/vendor/autoload.php';
-// use WC_Dem_Gateway;
 
 use App\Controller\WC_Dem_Custom_Menu;
 
