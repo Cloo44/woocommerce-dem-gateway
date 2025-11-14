@@ -9,6 +9,7 @@ The custom "Payments/Paiements" tab in the sidebar replaces the default one.
 ```
 woocommerce-dem-gateway/  
 |-- woocommerce-dem-gateway.php  
+|-- class-wc-dem-gateway.php  
 |-- README.md  
 |-- App
 |---|-- Controller/  
